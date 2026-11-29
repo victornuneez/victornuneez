@@ -16,7 +16,7 @@ Paraguay · CodePRO, Penguin Academy
 
 ## Sobre mí
 
-Soy desarrollador de software orientado al backend, egresado del programa CodePRO de Penguin Academy. Mi formación práctica se centra en APIs REST, autenticación, bases de datos y aplicaciones web completas con JavaScript y Node.js.
+Soy desarrollador de software, egresado del programa CodePRO de Penguin Academy. Mi formación práctica se centra en APIs REST, autenticación, bases de datos y aplicaciones web completas con JavaScript y Node.js.
 
 Disfruto comprender la lógica de negocio, diseñar la aplicación y transformar sus reglas en soluciones funcionales. Busco mi primera experiencia profesional en un equipo de desarrollo Backend o Full Stack.
 
