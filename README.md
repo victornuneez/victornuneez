@@ -1,94 +1,70 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Hey!+I'm+Victor+Nuñez+👋;Fullstack+Developer+Jr.;JavaScript+%7C+Node.js+%7C+React+%7C+MongoDB)](https://git.io/typing-svg)
+# Víctor Núñez Ayala
+
+**Desarrollador de Software | Backend & Full Stack**
+
+JavaScript · TypeScript · Node.js · Express · MongoDB · SQL
 
 <img src="https://raw.githubusercontent.com/victornuneez/victornuneez/main/matrix.svg" width="700" alt="Matrix Rain"/>
 
-</div>
+Paraguay · CodePRO, Penguin Academy
 
----
-
-## 👨‍💻 Sobre mí
-
-Soy **Fullstack Developer Jr.**, formado en el programa **CodePRO de Penguin Academy**.
-
-Mi principal experiencia práctica está enfocada en **JavaScript, Node.js, Express y MongoDB**, desarrollando aplicaciones web completas, APIs REST, sistemas de autenticación, persistencia de datos y arquitecturas organizadas por responsabilidades.
-
-También tengo experiencia trabajando con **React, Vanilla JS y Python/Flask**, además de proyectos donde exploro conceptos como Virtual DOM, gestión de estado, WebSockets, testing y microservicios.
-
-📍 Asunción, Paraguay &nbsp;|&nbsp; Penguin Academy · CodePRO
-
----
-
-## 🛠️ Tech Stack
-
-### Languages
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-### Markup & Styling
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-### Backend
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
-![express-session](https://img.shields.io/badge/express--session-000000?style=for-the-badge&logo=express&logoColor=white)
-
-### Frontend
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Pug](https://img.shields.io/badge/Pug-A86454?style=for-the-badge&logo=pug&logoColor=white)
-![EJS](https://img.shields.io/badge/EJS-B4CA65?style=for-the-badge&logo=ejs&logoColor=black)
-
-### Mobile
-
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-
-### Databases
-
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
-
-### Architecture & Development
-
-![MVC](https://img.shields.io/badge/MVC-6C63FF?style=for-the-badge)
-![REST API](https://img.shields.io/badge/REST%20API-005571?style=for-the-badge)
-![Microservices](https://img.shields.io/badge/Microservices-FF6B6B?style=for-the-badge)
-![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=for-the-badge&logo=socket.io&logoColor=white)
-
-### Testing & Tools
-
-![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
----
-
-## 🧠 Áreas de interés
-
-- Desarrollo backend con **JavaScript y Node.js**
-- Desarrollo frontend con **React y JavaScript**
-- Diseño y construcción de **APIs REST**
-- Arquitectura y separación de responsabilidades
-- Persistencia y modelado de datos
-- Autenticación y autorización
-- Testing y calidad de software
-- Comprensión de abstracciones y funcionamiento interno de frameworks
-
-## 🤝 Contacto
-
-<div style="display: flex; justify-content: center; gap: 10px;">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/victornuneez)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/victornuneez)
+[LinkedIn](https://www.linkedin.com/in/victornuneez/) · [Ver repositorios](https://github.com/victornuneez?tab=repositories)
 
 </div>
+
+## Sobre mí
+
+Soy desarrollador de software orientado al backend, egresado del programa CodePRO de Penguin Academy. Mi formación práctica se centra en APIs REST, autenticación, bases de datos y aplicaciones web completas con JavaScript y Node.js.
+
+Disfruto comprender la lógica de negocio, diseñar la aplicación y transformar sus reglas en soluciones funcionales. Busco mi primera experiencia profesional en un equipo de desarrollo Backend o Full Stack.
+
+## Proyectos destacados
+
+Proyectos académicos individuales, con código fuente y demos públicas para explorar sus funcionalidades.
+
+| Proyecto | Qué construí | Código y demo |
+| --- | --- | --- |
+| **Authentication** | Autenticación con TypeScript, JWT, rotación de refresh tokens, sesiones, roles y protección CSRF. | [Repositorio](https://github.com/victornuneez/Authentication) · [Live Demo](https://authentication-demo-bj9d.onrender.com) |
+| **Online-Store-Node-js** | Tienda con catálogo, control de stock, compras simuladas y gestión de pedidos. Dos servidores Express con MongoDB compartido. | [Repositorio](https://github.com/victornuneez/Online-Store-Node-js) · [Tienda](https://online-store-demo-ggf9.onrender.com) · [Admin](https://online-store-admin-zk9y.onrender.com/auth/login) |
+| **API-REST + Frontend-React + Frontend-VanillaJS** | Organizador de enlaces con CRUD, etiquetas, comentarios y votos. Dos interfaces SPA consumen una API REST común. | [API](https://github.com/victornuneez/API-REST) · [React](https://github.com/victornuneez/Frontend-React) · [VanillaJS](https://github.com/victornuneez/Frontend-VanillaJS) · [Demo React](https://victornuneez.github.io/Frontend-React/) · [Demo VanillaJS](https://victornuneez.github.io/Frontend-VanillaJS/) |
+| **Framework--Apheleia + Dev-Ticket** | Mini-framework propio en JavaScript con Virtual DOM, reconciliación y estado centralizado, aplicado a un gestor de tareas. | [Framework](https://github.com/victornuneez/Framework--Apheleia) · [Dev-Ticket](https://github.com/victornuneez/Dev-Ticket) · [Live Demo](https://victornuneez.github.io/Dev-Ticket/) |
+
+> Las demos alojadas en Render pueden demorar en el primer acceso. Utilizá únicamente datos ficticios.
+
+### Otros proyectos técnicos
+
+| Proyecto | Qué practiqué |
+| --- | --- |
+| [Testing-JS](https://github.com/victornuneez/Testing-JS) | Chat con Socket.IO y pruebas unitarias y de integración con Jest. |
+| [Microservices](https://github.com/victornuneez/Microservices) | Tres servicios Flask con SQLite independiente, JWT y Circuit Breaker. |
+| [CRUDJS](https://github.com/victornuneez/CRUDJS) | MVC, PostgreSQL y consultas parametrizadas en un ranking de temas. |
+| [aesthetic](https://github.com/victornuneez/aesthetic) | Editor de fotografías con Flutter, cinco filtros y exportación PNG. [Live Demo](https://victornuneez.github.io/aesthetic/) |
+| [AppTask--Flutter](https://github.com/victornuneez/AppTask--Flutter) | Gestor de tareas con persistencia local y navegación. [Live Demo](https://victornuneez.github.io/AppTask--Flutter/) |
+
+## Tecnologías
+
+| Área | Tecnologías utilizadas en mis proyectos |
+| --- | --- |
+| Stack principal | JavaScript, Node.js, Express |
+| Backend y seguridad | TypeScript, APIs REST, JWT, sesiones, Python, Flask |
+| Frontend | React, HTML5, CSS3, JavaScript, EJS, Pug |
+| Bases de datos | MongoDB, PostgreSQL, SQLite, SQL |
+| Móvil | Flutter, Dart |
+| Testing y herramientas | Jest, Git, GitHub, Postman, Docker |
+
+## Formación y colaboración
+
+**Penguin Academy · Programa CodePRO (2025–2026)**
+
+- Supervisor de proyectos académicos: revisión de código, evaluaciones prácticas, seguimiento y feedback a más de 30 participantes.
+- Team Lead en el hackathon [La Voz Paraguay](https://github.com/victornuneez/Penguin--Hackaton--La-Voz-Paraguay): coordinación de un equipo de cinco integrantes en el desarrollo de una plataforma web de reportes ciudadanos.
+
+## Actualmente aprendiendo
+
+C# y .NET, con foco en Clean Architecture, inyección de dependencias y Entity Framework Core.
+
+## Contacto
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/victornuneez/)
