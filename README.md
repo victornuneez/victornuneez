@@ -10,17 +10,23 @@ Me gusta entender cómo funcionan las aplicaciones, desde las reglas de negocio 
 
 Mi principal interés está en el desarrollo backend, aunque también disfruto explorar otras áreas del desarrollo de software. Aprendo construyendo aplicaciones, experimentando con distintas tecnologías y buscando comprender las decisiones que hay detrás de cada solución.
 
-## Tecnologías y herramientas
+## Tecnologías y herramientas que he utilizado
 
 | Categoría | Tecnologías |
 |---|---|
-| Lenguajes | JavaScript, TypeScript, Python, C#, Dart |
+| Lenguajes | JavaScript, TypeScript, Python, C#, Dart, C++ |
 | Backend | Node.js, Express, ASP.NET Core, Flask |
 | Frontend | React, HTML, CSS |
 | Desarrollo móvil | Flutter |
 | Bases de datos | PostgreSQL, MongoDB, SQLite |
+| Acceso a datos | Entity Framework Core, Mongoose, SQLAlchemy |
 | Pruebas | Jest |
-| Herramientas | Git, Docker, GitHub Actions |
+| Control de versiones | Git, GitHub |
+| Contenedores y orquestación | Docker, Docker Compose, Kubernetes, Minikube, Helm |
+| CI/CD | GitHub Actions |
+| Observabilidad | Serilog, Seq |
+| Documentación de APIs | OpenAPI, Scalar |
+| Procesamiento de datos | Pandas, Jupyter Notebook |
 
 ## Intereses técnicos
 
