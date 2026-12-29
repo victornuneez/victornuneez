@@ -1,6 +1,11 @@
 # Víctor Nuñez Ayala
 
-**Desarrollador de Software · Paraguay**  
+**Desarrollador de Software · Paraguay**
+
+<p align="center">
+  <img src="./matrix.svg" width="700" alt="Animación Matrix Rain">
+</p>
+
 [LinkedIn](https://www.linkedin.com/in/victornuneez/)
 
 Mi fortaleza es el desarrollo backend. Me interesa entender cómo funciona un proceso antes de escribir código, desde lo que necesita el usuario hasta las reglas que debe cumplir la aplicación cuando algo sale mal.
